@@ -1,0 +1,131 @@
+<?php
+
+return [
+    'categories' => [
+        [
+            'category' => 'Cooking Essentials',
+            'items' => [
+                'Sugar (White, Brown)',
+                'Salt',
+                'Cooking Oil',
+                'Soy Sauce (Silver Swan, Datu Puti)',
+                'Vinegar (Datu Puti, Silver Swan)',
+                'Ketchup (UFC, Tapa)',
+                'Magic Sarap',
+                'Knorr Cubes (Chicken, Pork, Beef, Sinigang)',
+                'Ajinomoto',
+                'Del Monte Quick \'n Easy Mixes (Afritada, Caldereta)',
+            ],
+        ],
+        [
+            'category' => 'Canned Goods',
+            'items' => [
+                'Australian Corned Beef',
+                'Toyo',
+                '555',
+                'Pure Foods Corned Beef',
+                'Holiday Pork & Beans',
+                'Chum',
+                'Argentina (Meat Loaf, Corned Beef)',
+                'Fiesta',
+                'Mega',
+                'CDO (Corned Beef, Meat Loaf)',
+                'Ligo',
+                'Young\'s Town',
+                'Century Tuna',
+            ],
+        ],
+        [
+            'category' => 'Milk & Baby Needs',
+            'items' => [
+                'Bear Brand',
+                'Nido',
+                'Alaska',
+                'BonnaKid',
+                'Enfagrow',
+                'EQ Dry Diapers',
+                'Sweetbaby Diapers',
+                'Drypers Diapers',
+                'Baby Now Diapers',
+                'MamyPoko Diapers',
+                'Huggies',
+                'Pampers',
+                'Johnson\'s Baby Powder',
+                'Tender Care Baby Powder',
+                'Babyflo Baby Powder',
+                'Himalaya Baby Powder',
+            ],
+        ],
+        [
+            'category' => 'Frozen Goods',
+            'items' => [
+                'Hotdog',
+                'Longganisa',
+                'Squid Ball',
+                'Chicken Ham',
+            ],
+        ],
+        [
+            'category' => 'Alcoholic Drinks',
+            'items' => [
+                'Smirnoff',
+                'San Miguel Pilsen',
+                'The Bar',
+                'Tanduay Select',
+                'Tanduay Jr/Sr',
+                'Fundador',
+                'Primera',
+                '1512',
+            ],
+        ],
+        [
+            'category' => 'Snacks & Light Meals',
+            'subcategories' => [
+                [
+                    'subcategory' => 'Chips and Crackers',
+                    'items' => [
+                        'Piattos',
+                        'Oishi',
+                        'Jack n\' Jill',
+                        'Nova',
+                        'Chippy',
+                    ],
+                ],
+                [
+                    'subcategory' => 'Candies and Chewing Gum',
+                    'items' => [
+                        'White Rabbit',
+                        'Snowbear',
+                        'Judge',
+                        'Kopiko',
+                        'Maxx',
+                        'Mentos',
+                        'Fruittella',
+                    ],
+                ],
+                [
+                    'subcategory' => 'Biscuits and Cookies',
+                    'items' => [
+                        'Skyflakes',
+                        'Magic Flakes',
+                        'Hansel',
+                        'Tiger',
+                        'Presto',
+                        'Rebisco',
+                        'Dewberry',
+                        'Bingo',
+                    ],
+                ],
+                [
+                    'subcategory' => 'Instant Noodles',
+                    'items' => [
+                        'Pancit Canton (Original, Kalamansi, Hot Chili)',
+                        'Lucky Me! (Beef, Chicken)',
+                        'Quick Chow',
+                        'Cup Noodles',
+                    ],
+                ],
+            ],
+        ],
+    ],
+];
